@@ -20,17 +20,23 @@
   <ul>
     <li><strong>Gmail (yalnızca okuma):</strong> okunmamış maillerin yalnızca gönderen ve konu bilgisi okunur.
       Mail içeriği okunmaz; mail gönderilmez, silinmez, değiştirilmez.</li>
-    <li><strong>Google Takvim:</strong> sahibinin etkinlikleri okunur; sahibi isteyince etkinlik eklenir.</li>
+    <li><strong>Google Takvim:</strong> sahibinin etkinlikleri okunur; sahibi isteyince etkinlik eklenir. Sahibi
+      hatırlatma kurduğunda, telefona bildirim gelmesi için takvime bir hatırlatma etkinliği eklenir; bu etkinlik
+      hatırlatma bitince ya da iptal edilince silinir. Yazılımın kendi eklemediği etkinlikler değiştirilmez,
+      silinmez.</li>
   </ul>
 
   <h2>Kullanım ve saklama</h2>
   <ul>
-    <li>Bu veriler yalnızca sahibinin kendi isteklerine cevap vermek için kullanılır.</li>
-    <li>Sahibi sorduğunda, cevabı hazırlamak için maillerin gönderen/konu bilgisi ve etkinliklerin saat ve
-      başlığı, yazılımın kullandığı yapay zekâ hizmetine iletilebilir.</li>
-    <li>Sahibi isterse bildirimler yalnızca sahibinin kendi telefonuna gönderilir; bu mesajlar mesajlaşma
-      hizmetinin sunucularından geçer.</li>
-    <li>Google oturum anahtarı sahibinin bilgisayarında şifreli saklanır. Verileri tutan bir sunucu yoktur.</li>
+    <li>Bu veriler yalnızca sahibine kendi bilgilerini göstermek, sorularına cevap vermek ve ona bildirim ve
+      hatırlatma vermek için kullanılır.</li>
+    <li>Sahibiyle konuşurken ya da yeni mail ve etkinlik bildirimleri sesli okunurken, maillerin gönderen/konu
+      bilgisi ve etkinliklerin saat ve başlığı, yazılımın kullandığı yapay zekâ ve ses hizmetlerine iletilebilir.
+      Mail içeriği hiçbir hizmete iletilmez.</li>
+    <li>Bildirimler yalnızca sahibinin kendi telefonuna gönderilir; bu mesajlar mesajlaşma hizmetinin
+      sunucularından geçer.</li>
+    <li>Google oturum anahtarı sahibinin bilgisayarında şifreli saklanır. Yazılımın verileri tuttuğu kendi
+      sunucusu yoktur.</li>
   </ul>
 
   <h2>Paylaşım</h2>
@@ -56,18 +62,22 @@
       <li><strong>Gmail (read-only):</strong> only the sender and subject of unread emails are read. Email bodies
         are not read; no email is sent, deleted or modified.</li>
       <li><strong>Google Calendar:</strong> the owner's events are read, and events are added when the owner
-        asks.</li>
+        asks. When the owner sets a reminder, a reminder event is added to the calendar so that the phone shows a
+        notification; that event is deleted when the reminder is done or cancelled. Events the software did not
+        add itself are never changed or deleted.</li>
     </ul>
 
     <h2>Use and storage</h2>
     <ul>
-      <li>This data is used only to answer the owner's own requests.</li>
-      <li>When the owner asks, the sender/subject of emails and the time and title of events may be passed to
-        the AI service the software uses, to prepare the answer.</li>
-      <li>If the owner chooses, notifications are sent only to the owner's own phone; these messages pass
-        through the messaging service's servers.</li>
-      <li>The Google sign-in token is stored encrypted on the owner's computer. There is no server that stores
-        data.</li>
+      <li>This data is used only to show the owner their own information, answer their questions and give them
+        notifications and reminders.</li>
+      <li>While talking with the owner, or when new email and event notifications are read aloud, the
+        sender/subject of emails and the time and title of events may be passed to the AI and voice services the
+        software uses. Email bodies are never passed to any service.</li>
+      <li>Notifications are sent only to the owner's own phone; these messages pass through the messaging
+        service's servers.</li>
+      <li>The Google sign-in token is stored encrypted on the owner's computer. The software has no server of
+        its own that stores data.</li>
     </ul>
 
     <h2>Sharing</h2>
